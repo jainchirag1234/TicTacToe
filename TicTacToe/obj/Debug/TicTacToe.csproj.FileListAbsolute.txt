@@ -1,0 +1,9 @@
+D:\.net Assignment\TicTacToe\TicTacToe\bin\Debug\TicTacToe.exe.config
+D:\.net Assignment\TicTacToe\TicTacToe\obj\Debug\TicTacToe.csprojResolveAssemblyReference.cache
+D:\.net Assignment\TicTacToe\TicTacToe\obj\Debug\TicTacToe.Form1.resources
+D:\.net Assignment\TicTacToe\TicTacToe\obj\Debug\TicTacToe.Properties.Resources.resources
+D:\.net Assignment\TicTacToe\TicTacToe\obj\Debug\TicTacToe.csproj.GenerateResource.Cache
+D:\.net Assignment\TicTacToe\TicTacToe\bin\Debug\TicTacToe.exe
+D:\.net Assignment\TicTacToe\TicTacToe\bin\Debug\TicTacToe.pdb
+D:\.net Assignment\TicTacToe\TicTacToe\obj\Debug\TicTacToe.exe
+D:\.net Assignment\TicTacToe\TicTacToe\obj\Debug\TicTacToe.pdb
